@@ -1,0 +1,6 @@
+pyproject.toml
+qsql_course.egg-info/PKG-INFO
+qsql_course.egg-info/SOURCES.txt
+qsql_course.egg-info/dependency_links.txt
+qsql_course.egg-info/requires.txt
+qsql_course.egg-info/top_level.txt
